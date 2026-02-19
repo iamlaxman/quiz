@@ -1,0 +1,190 @@
+/* ============================================
+   END PAGE - ACADEMIC CEREMONY STYLE
+   ============================================ */
+
+/* CSS Variables */
+:root {
+    --academic-blue: #0b3c5d;
+    --academic-blue-dark: #082d47;
+    --gold: #f4b41a;
+    --white: #ffffff;
+    --white-muted: rgba(255, 255, 255, 0.85);
+}
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0b3c5d;
+    background: var(--academic-blue);
+    color: var(--white);
+    min-height: 100vh;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main Container */
+.end-container {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    position: relative;
+    background-color: #0b3c5d;
+}
+
+/* Content Wrapper */
+.end-content {
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+}
+
+/* Logo Section */
+.logo-section {
+    margin-bottom: 2rem;
+}
+
+.school-logo {
+    max-width: 120px;
+    max-height: 120px;
+    object-fit: contain;
+}
+
+/* Main Heading */
+.main-heading {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 1.25rem;
+    color: var(--white-muted);
+    margin-bottom: 2rem;
+    font-weight: 400;
+}
+
+/* Divider */
+.divider {
+    width: 200px;
+    height: 2px;
+    background: var(--gold);
+    margin: 2rem auto;
+}
+
+/* Info Sections */
+.info-section {
+    margin-bottom: 1.5rem;
+}
+
+.info-label {
+    font-size: 1rem;
+    color: var(--white-muted);
+    margin-bottom: 0.5rem;
+    font-weight: 400;
+}
+
+.info-value {
+    font-size: 1.5rem;
+    color: var(--white);
+    font-weight: 600;
+}
+
+/* Credit Section */
+.credit-section {
+    margin-top: 1rem;
+}
+
+.credit-label {
+    font-size: 0.875rem;
+    color: var(--white-muted);
+    margin-bottom: 0.25rem;
+    font-weight: 400;
+}
+
+.credit-name {
+    font-size: 1.25rem;
+    color: var(--gold);
+    font-weight: 600;
+}
+
+/* Footer */
+.end-footer {
+    position: absolute;
+    bottom: 2rem;
+    left: 0;
+    right: 0;
+    text-align: center;
+}
+
+.end-footer p {
+    font-size: 0.875rem;
+    color: var(--white-muted);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    .main-heading {
+        font-size: 2.25rem;
+    }
+    
+    .subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .info-value {
+        font-size: 1.25rem;
+    }
+    
+    .school-logo {
+        max-width: 100px;
+        max-height: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .end-container {
+        padding: 1.5rem;
+    }
+    
+    .main-heading {
+        font-size: 1.75rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+    
+    .info-value {
+        font-size: 1.1rem;
+    }
+    
+    .divider {
+        width: 150px;
+    }
+    
+    .school-logo {
+        max-width: 80px;
+        max-height: 80px;
+    }
+}
